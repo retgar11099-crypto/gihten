@@ -1,4 +1,4 @@
-const CACHE = 'gihten-v3'
+const CACHE = 'gihten-v4'
 const OFFLINE_URL = './offline.html'
 const PRECACHE = ['./', './index.html', './offline.html', './manifest.webmanifest', './favicon.svg']
 
